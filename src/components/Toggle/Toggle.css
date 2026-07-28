@@ -1,0 +1,342 @@
+/* ==========================================================
+   FIGMA MENTORS LANDING PAGE STYLES (MATCHING TARGET IMAGE)
+   ========================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+@font-face {
+    font-family: "Exima Geometric";
+    src: url("../assets/fonts/exima_geometric/Exima Geometric.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+.figma-mentor-landing {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #FFFFFF;
+  font-family: 'Ek Mukta', sans-serif;
+  overflow-x: hidden;
+  padding-bottom: 120px;
+}
+
+.landing-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(5, 10, 20, 0.3) 0%,
+    rgba(5, 10, 20, 0.5) 50%,
+    rgba(5, 10, 20, 0.75) 100%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+.figma-content-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 60px 40px 60px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ----------------------------------------------------------
+   TOP BAT BADGES ROW (CORE / NON CORE)
+   ---------------------------------------------------------- */
+
+.top-bat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1240px;
+  margin-top: 10px;
+  margin-bottom: 0px;
+}
+
+.bat-badge-box {
+  position: relative;
+  width: 520px;
+  height: 280px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  user-select: none;
+}
+
+.bat-badge-box:hover {
+  transform: scale(1.04);
+  filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.6));
+}
+
+.bat-badge-box.active {
+  filter: drop-shadow(0 0 25px rgba(255, 255, 255, 0.9));
+}
+
+.bat-symbol-shape {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bat-png-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: brightness(0.9) drop-shadow(0 6px 12px rgba(0, 0, 0, 0.9));
+}
+
+.bat-badge-text {
+  position: relative;
+  z-index: 3;
+  font-family: 'Ek Mukta', sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 60px;
+  color: #FFFFFF;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.95), 0 0 15px rgba(255, 255, 255, 0.7);
+  letter-spacing: 0.06em;
+  margin-top: 15px;
+}
+
+/* ----------------------------------------------------------
+   CENTRAL BAT EMBLEM OVER LIGHT BEAM
+   ---------------------------------------------------------- */
+
+.central-bat-container {
+  position: relative;
+  width: 520px;
+  height: 240px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -60px;
+  margin-bottom: 20px;
+  pointer-events: none;
+}
+
+.central-bat-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: brightness(0.95) drop-shadow(0 0 20px rgba(255, 255, 255, 0.4));
+}
+
+/* ----------------------------------------------------------
+   10 FILTER PILL RECTANGLES GRID (2 COLUMNS OF 5)
+   ---------------------------------------------------------- */
+
+.filter-rectangles-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1240px;
+  gap: 60px;
+  margin-bottom: 90px;
+}
+
+.filter-column {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  flex: 1;
+  max-width: 506px;
+}
+
+.filter-rectangle-btn {
+  box-sizing: border-box;
+  width: 100%;
+  height: 72px;
+  background: #121F2F;
+  border: 2px solid #FCFDF6;
+  border-radius: 16px;
+  font-family: 'Ek Mukta', sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 30px;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+  user-select: none;
+}
+
+.filter-rectangle-btn:hover {
+  background: #1E334D;
+  border-color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7), 0 0 14px rgba(252, 253, 246, 0.4);
+}
+
+.filter-rectangle-btn.active {
+  background: #2A4868;
+  border-color: #81D4FA;
+  box-shadow: 0 0 20px rgba(129, 212, 250, 0.6);
+  color: #81D4FA;
+}
+
+/* ----------------------------------------------------------
+   MENTOR CARDS 3x2 GRID SECTION
+   ---------------------------------------------------------- */
+
+.mentor-cards-section {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.mentor-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 30px;
+  row-gap: 70px;
+  width: 100%;
+  justify-items: center;
+  align-items: center;
+}
+
+.mentor-grid-item {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* ----------------------------------------------------------
+   RESPONSIVE DESIGN ADJUSTMENTS
+   ---------------------------------------------------------- */
+
+@media (max-width: 1100px) {
+  .top-bat-row {
+    flex-direction: row;
+    justify-content: center;
+    gap: 16px;
+    width: 100%;
+    max-width: 600px;
+    margin-top: 10px;
+  }
+
+  .bat-badge-box {
+    width: 180px;
+    height: 120px;
+  }
+
+  .bat-badge-text {
+    font-size: 16px;
+    line-height: 24px;
+    margin-top: 5px;
+  }
+
+  .central-bat-container {
+    display: none;
+  }
+
+  .filter-rectangles-container {
+    flex-direction: row;
+    justify-content: center;
+    gap: 16px;
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 40px;
+  }
+
+  .filter-column {
+    flex: 1;
+    max-width: 240px;
+    gap: 12px;
+  }
+
+  .filter-rectangle-btn {
+    height: 48px;
+    font-size: 15px;
+    line-height: 20px;
+    border-radius: 12px;
+  }
+
+  .mentor-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 20px;
+    row-gap: 40px;
+  }
+}
+
+@media (max-width: 767px) {
+  .figma-content-container {
+    padding: 42px 10px 40px 10px;
+  }
+
+  .top-bat-row {
+    flex-direction: row;
+    justify-content: center;
+    gap: 12px;
+    max-width: 320px;
+    margin-top: 18px !important;
+  }
+
+  .bat-badge-box {
+    width: 144px;
+    height: 102px;
+  }
+
+  .bat-badge-text {
+    font-size: 13px;
+    line-height: 22px;
+    margin-top: 8px;
+  }
+
+  .filter-rectangles-container {
+    flex-direction: row;
+    justify-content: center;
+    gap: 12px;
+    max-width: 320px;
+    margin-bottom: 30px;
+  }
+
+  .filter-column {
+    flex: 1;
+    max-width: 143px;
+    gap: 8px;
+  }
+
+  .filter-rectangle-btn {
+    height: 32px;
+    font-size: 11px;
+    line-height: 14px;
+    border-radius: 10px;
+    border-width: 1px;
+  }
+
+  .mentor-cards-grid {
+    grid-template-columns: repeat(2, 110px);
+    justify-content: center;
+    column-gap: 16px;
+    row-gap: 30px;
+  }
+}
+

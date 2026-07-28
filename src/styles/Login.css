@@ -1,0 +1,441 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+/* Default styles for all devices */
+.login-page.form-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    padding: 0 20px 60px 20px;
+    background: #1C1C2E;
+    width: 100%;
+    overflow: hidden;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+/* Background Wrapper (Locks bg image and SVG together) */
+.login-page .bg-container {
+    position: absolute;
+    width: 2315px;
+    height: 1292px;
+    left: 50%;
+    transform: translateX(-50%) translateX(36.5px);
+    top: -110px;
+    z-index: 0;
+    pointer-events: none;
+
+}
+
+.login-page .register-bg-img {
+    position: absolute;
+    top: -30px;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Batman SVG Element (Group 25) */
+.login-page .batman-group25-img {
+    position: absolute;
+    width: 480px;
+    height: 853px;
+    left: 900px;
+    /* Figma offset: 448px - (-433px) */
+    top: -105px;
+    /* Figma offset */
+    z-index: 1;
+    pointer-events: none;
+
+}
+
+.login-page .image-containerr {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: 485px;
+    max-width: 90vw;
+    height: 143px;
+    margin-top: 225px;
+    margin-bottom: 30px;
+    z-index: 2;
+}
+
+.login-page .logoo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.heading {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: rgb(245, 240, 240);
+
+}
+
+.input2 {
+    font-family: 'Space Grotesk', serif;
+    width: 578px;
+    max-width: 100%;
+    height: 58px;
+    border: none;
+    border-radius: 20px;
+    font-size: 22px;
+    background-color: rgba(164, 180, 184, 0.45);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    color: #ffffff;
+    padding: 0 20px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    z-index: 2;
+    transition: all 0.3s ease;
+}
+
+.input2:focus {
+    background-color: rgba(164, 180, 184, 0.72);
+    outline: none;
+}
+
+/* LDAP Container with Domain Badge */
+.ldap-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 578px;
+    max-width: 100%;
+    margin-bottom: 10px;
+    z-index: 2;
+    box-sizing: border-box;
+}
+
+.ldap-container .ldap-input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    margin-bottom: 0 !important;
+}
+
+.ldap-domain-badge {
+    height: 58px;
+    padding: 0 22px;
+    background: rgba(164, 180, 184, 0.45);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: none;
+    border-radius: 20px;
+    color: rgba(255, 255, 255, 0.9);
+    font-family: 'Space Grotesk', serif;
+    font-size: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    user-select: none;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+/* Prevent Chrome autofill white/blue background */
+.input2:-webkit-autofill,
+.input2:-webkit-autofill:hover,
+.input2:-webkit-autofill:focus,
+.input2:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px rgba(164, 180, 184, 0.45) inset !important;
+    -webkit-text-fill-color: #ffffff !important;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+.css-b62m3t-container {
+    font-family: 'Space Grotesk';
+    width: 578px;
+}
+
+.input2::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* Password Input Container */
+.password-input-container {
+    position: relative;
+    width: 578px;
+    max-width: 100%;
+    margin-bottom: 10px;
+    z-index: 2;
+}
+
+.password-input-container .input2 {
+    width: 100%;
+    padding-right: 60px;
+    /* Make room for the eye icon */
+    margin-bottom: 0;
+}
+
+/* Password Toggle Button */
+.password-toggle {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 18px;
+    padding: 8px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 35px;
+    height: 35px;
+}
+
+.password-toggle:hover {
+    color: rgba(255, 255, 255, 0.685);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.password-toggle:active {
+    transform: translateY(-50%) scale(0.95);
+}
+
+.email-domain {
+    width: 50px;
+    margin-right: 8px;
+    text-align: center;
+}
+
+/* Updated Login Button Styles to match new specs */
+.button {
+    margin: 15px;
+    width: 315px;
+    height: 65px;
+    padding: 0;
+    background-color: #C8A840;
+    border: none;
+    border-radius: 20px;
+    color: black;
+    font-family: 'Exima Geometric', 'Space Grotesk', serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 100%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+    box-shadow: 1px 4px 5px 3px rgba(0, 0, 0, 0.8);
+    transition: all 0.3s ease;
+    z-index: 2;
+}
+
+.button:hover {
+    background-color: #e8b510;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.button:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+.button-disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background-color: #C8A840;
+}
+
+.button-disabled:hover {
+    opacity: 0.5;
+    transform: none;
+    box-shadow: none;
+}
+
+.error-message {
+    color: red;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Responsive styles for tablets */
+@media (min-width: 600px) {
+    .form-container {
+        overflow-x: hidden;
+        padding: 40px;
+    }
+
+    .logoo {
+        width: 544px;
+        height: 199px;
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .email-input input,
+    .input2,
+    .react-select__control {
+        max-width: 591px;
+        height: 68px;
+    }
+
+    .password-input-container {
+        max-width: 591px;
+    }
+
+    .password-input-container .input2 {
+        padding-right: 60px;
+    }
+
+    .css-b62m3t-container {
+        max-width: 591px;
+    }
+
+    .button {
+        width: 315px;
+        height: 65px;
+        font-size: 30px;
+    }
+}
+
+/* Responsive styles for desktops */
+@media (min-width: 1024px) {
+    .form-container {
+        overflow-x: hidden;
+        padding: 60px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .logoo {
+        width: 544px;
+        height: 199px;
+        max-width: 100%;
+    }
+
+    .email-input input,
+    .input2,
+    .react-select__control,
+    .css-b62m3t-container {
+        max-width: 591px;
+        height: 68px;
+    }
+
+    .password-input-container {
+        max-width: 591px;
+    }
+
+    .password-input-container .input2 {
+        padding-right: 60px;
+    }
+
+    .button {
+        width: 315px;
+        height: 65px;
+        font-size: 30px;
+    }
+}
+
+/* Responsive styles for small screens (mobiles) */
+@media (max-width: 599px) {
+    .form-container {
+        padding: 20px 10px;
+    }
+
+    .logoo {
+        width: 100%;
+        height: auto;
+        max-height: 100px;
+        margin-bottom: 20px;
+    }
+
+    .input2 {
+        width: 100%;
+        font-size: 16px;
+        height: 55px;
+    }
+
+    .password-input-container {
+        width: 100%;
+    }
+
+    .password-input-container .input2 {
+        padding-right: 50px;
+        font-size: 16px;
+        height: 55px;
+    }
+
+    .password-toggle {
+        font-size: 16px;
+        right: 15px;
+        min-width: 30px;
+        height: 30px;
+        padding: 6px;
+    }
+
+    .css-b62m3t-container {
+        width: 100%;
+    }
+
+    .button {
+        width: 100%;
+        height: 55px;
+        font-size: 22px;
+    }
+
+    .heading {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .error-message {
+        font-size: 12px;
+        text-align: center;
+    }
+}
+
+#registerlink {
+    position: relative;
+    z-index: 10;
+    margin-top: 20px;
+    font-family: 'Oxanium', 'Space Grotesk', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #FFFFFF;
+    text-align: center;
+    background: transparent;
+    border: none;
+    padding: 0;
+    box-shadow: none;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
+    transition: all 0.3s ease;
+}
+
+#registerlink:hover {
+    border: none;
+    box-shadow: none;
+    background: transparent;
+}
+
+#registerlink a {
+    color: #FFFFFF !important;
+    font-family: 'Oxanium', 'Space Grotesk', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    text-decoration: underline;
+    margin-left: 6px;
+    transition: opacity 0.2s ease;
+}
+
+#registerlink a:hover {
+    color: #FFFFFF !important;
+    opacity: 0.85;
+}

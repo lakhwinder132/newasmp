@@ -1,0 +1,124 @@
+/* ==========================================================
+   FIGMA WISHLIST PAGE STYLES (MATCHING TARGET IMAGE)
+   ========================================================== */
+
+.wishlist-page-container {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #FFFFFF;
+  font-family: 'Oxanium', sans-serif;
+  overflow-x: hidden;
+  padding-bottom: 100px;
+}
+
+.wishlist-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 15, 25, 0.3) 0%,
+    rgba(8, 12, 20, 0.5) 50%,
+    rgba(5, 8, 15, 0.75) 100%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+.wishlist-content-wrapper {
+  position: relative;
+  z-index: 2;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 40px 40px 60px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.wishlist-header-space {
+  height: 90px;
+  width: 100%;
+}
+
+/* ----------------------------------------------------------
+   WISHLIST CARDS GRID (2 COLUMNS MATCHING FIGMA DESIGN)
+   ---------------------------------------------------------- */
+
+.wishlist-cards-section {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 60px;
+}
+
+.wishlist-grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 120px;
+  row-gap: 80px;
+  width: 100%;
+  justify-items: center;
+}
+
+.wishlist-grid-card-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Empty Wishlist Message */
+.empty-wishlist-msg {
+  text-align: center;
+  padding: 60px 20px;
+  color: #FFFFFF;
+  font-family: 'Oxanium', sans-serif;
+  font-size: 28px;
+}
+
+/* Proceed to Register Button */
+.register-action-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.proceed-register-btn {
+  background: rgba(26, 34, 49, 0.9);
+  border: 2px solid #A4B4B8;
+  border-radius: 40px;
+  padding: 14px 40px;
+  font-family: 'Oxanium', sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  color: #FFFFFF;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  transition: all 0.25s ease;
+}
+
+.proceed-register-btn:hover {
+  background: #2A4868;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.8), 0 0 15px rgba(164, 180, 184, 0.4);
+}
+
+/* ----------------------------------------------------------
+   RESPONSIVE DESIGN ADJUSTMENTS
+   ---------------------------------------------------------- */
+
+@media (max-width: 850px) {
+  .wishlist-grid-container {
+    grid-template-columns: 1fr;
+    row-gap: 60px;
+  }
+}
